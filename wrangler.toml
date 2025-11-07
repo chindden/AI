@@ -1,0 +1,16 @@
+name = "vless-trojan-snippet"
+type = "javascript"
+account_id = "your_account_id"
+workers_dev = true
+route = ""
+zone_id = ""
+
+[env.production]
+name = "vless-trojan-snippet-prod"
+route = "example.com/api/*"
+zone_id = "your_zone_id"
+
+[env.staging]
+name = "vless-trojan-snippet-staging"
+route = "staging.example.com/api/*"
+zone_id = "your_staging_zone_id"

@@ -1,0 +1,38 @@
+{
+  "name": "vless-trojan-snippet",
+  "version": "1.0.0",
+  "description": "VLESS + Trojan dual protocol snippet with automatic detection and SHA224 authentication",
+  "main": "snippet.js",
+  "scripts": {
+    "test": "node test.js",
+    "lint": "eslint .",
+    "deploy": "wrangler publish",
+    "deploy:staging": "wrangler publish --env staging",
+    "local": "wrangler dev",
+    "generate-sha224": "node -e \"console.log(require('crypto').createHash('sha224').update(process.argv[1]).digest('hex'))\"",
+    "generate-uuid": "node -e \"console.log(require('crypto').randomUUID())\""
+  },
+  "keywords": [
+    "vless",
+    "trojan",
+    "proxy",
+    "protocol",
+    "sha224",
+    "cloudflare",
+    "workers",
+    "auto-detect"
+  ],
+  "author": "AI Code Generator",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/vless-trojan-snippet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-repo/vless-trojan-snippet/issues"
+  },
+  "homepage": "https://github.com/your-repo/vless-trojan-snippet#readme"
+}
